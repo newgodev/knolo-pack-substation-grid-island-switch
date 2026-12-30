@@ -1,0 +1,129 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "433d266965a26513e698d3ef024990c18a585fc435c10cd6a2b1019e564cb1aa",
+    "stateRoot": "sha256-58b7920c5717811e6477a7c2e324c7134d5843c0ffffd7034764bd8bab82201c"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_67812eb152684fd980a943bb",
+    "createdAt": "2026-12-30T09:44:31.860Z",
+    "imageId": "substation-grid-island-switch",
+    "byteSha256": "433d266965a26513e698d3ef024990c18a585fc435c10cd6a2b1019e564cb1aa",
+    "stateRoot": "sha256-58b7920c5717811e6477a7c2e324c7134d5843c0ffffd7034764bd8bab82201c",
+    "query": "substation grid island switch policy rule",
+    "match": "all",
+    "hitCount": 2,
+    "durationMs": 10,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-58b7920c5717811e6477a7c2e324c7134d5843c0ffffd7034764bd8bab82201c",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 2,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "substation",
+              "phrase": false
+            },
+            {
+              "text": "grid",
+              "phrase": false
+            },
+            {
+              "text": "island",
+              "phrase": false
+            },
+            {
+              "text": "switch",
+              "phrase": false
+            },
+            {
+              "text": "policy",
+              "phrase": false
+            },
+            {
+              "text": "rule",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-6507c29d72bd882e35e992465489a25bda20731d4bb2de98184f15927ac6fe07",
+      "hits": [
+        {
+          "objectId": "sha256-9aca61f4699ec8260bfbe93b0882c2a649605fac71a6f2870da2694d4c68f023",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-288a67aa721386d456eac5ea613e17b396b344b3452dbb706a30c6731b903ec5",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-24ed29658a46b1e2705cca531a739a8602a7b1eb3d14b7a62cd77708cee41a4a"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-58b7920c5717811e6477a7c2e324c7134d5843c0ffffd7034764bd8bab82201c",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-6507c29d72bd882e35e992465489a25bda20731d4bb2de98184f15927ac6fe07",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-9aca61f4699ec8260bfbe93b0882c2a649605fac71a6f2870da2694d4c68f023",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-288a67aa721386d456eac5ea613e17b396b344b3452dbb706a30c6731b903ec5",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-fd3df8a8bf48728092bc9bb644871511b5445ba001ff5f13fe9ae4a628f58ea3"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-9aca61f4699ec8260bfbe93b0882c2a649605fac71a6f2870da2694d4c68f023",
+        "start": 0,
+        "end": 1212
+      },
+      {
+        "objectId": "sha256-288a67aa721386d456eac5ea613e17b396b344b3452dbb706a30c6731b903ec5",
+        "start": 0,
+        "end": 1360
+      }
+    ]
+  }
+}

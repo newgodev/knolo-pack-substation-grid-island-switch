@@ -1,0 +1,35 @@
+{
+  "caseId": "approved-closed-transition-island",
+  "substationId": "SUB-SYNTH-WEST-230KV",
+  "operation": "CLOSED_TRANSITION_ISLAND",
+  "scadaHeartbeatAgeSec": 4,
+  "scadaQualityFlag": "GOOD",
+  "syncRelayHealthy": true,
+  "phaseAngleDeg": 6,
+  "freqSlipMhz": 25,
+  "voltageDeltaPct": 2,
+  "permitIssued": true,
+  "dualOperatorSignoff": true,
+  "permitAgeMinutes": 15,
+  "islandCapacityMw": 100,
+  "islandLoadMw": 80,
+  "autoLoadShedArmed": false,
+  "postShedLoadMw": 80,
+  "breakers": [
+    {
+      "breakerId": "CB-101",
+      "role": "UTILITY_TIE",
+      "breakerState": "CLOSED",
+      "disconnectState": "CLOSED",
+      "groundSwitchClosed": false
+    },
+    {
+      "breakerId": "CB-201",
+      "role": "ISLAND_GEN",
+      "breakerState": "CLOSED",
+      "disconnectState": "CLOSED",
+      "groundSwitchClosed": false
+    }
+  ],
+  "expectedVerdict": "APPROVE_ISLAND_SWITCH"
+}

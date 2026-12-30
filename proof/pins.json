@@ -1,0 +1,23 @@
+{
+  "packName": "knolo-pack-substation-grid-island-switch",
+  "canonicalQuery": "substation grid island switch policy rule",
+  "partialQuery": "substation grid island switch policy rule",
+  "license": "Apache-2.0",
+  "allowPrivateUsed": false,
+  "disclaimer": "A receipt is an integrity check; it does not prove an external claim is true.",
+  "pack": "proof/substation-grid-island-switch.knolo",
+  "policy": "proof/policy.json",
+  "exportReport": "proof/export-report.json",
+  "sha256": "433d266965a26513e698d3ef024990c18a585fc435c10cd6a2b1019e564cb1aa",
+  "stateRoot": "sha256-58b7920c5717811e6477a7c2e324c7134d5843c0ffffd7034764bd8bab82201c",
+  "bytes": 10789,
+  "chunks": 5,
+  "findings": [],
+  "overrides": [],
+  "toolVersions": {
+    "@knolo/box": "0.1.4",
+    "@knolo/cli": "6.2.14",
+    "@knolo/core": "6.2.8",
+    "@knolo/mcp": "0.2.7"
+  }
+}

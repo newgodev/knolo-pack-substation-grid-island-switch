@@ -1,0 +1,35 @@
+{
+  "caseId": "deny-grounded-bus-interlock-fault",
+  "substationId": "SUB-SYNTH-WEST-230KV",
+  "operation": "OPEN_TRANSITION_ISLAND",
+  "scadaHeartbeatAgeSec": 3,
+  "scadaQualityFlag": "GOOD",
+  "syncRelayHealthy": true,
+  "phaseAngleDeg": 2,
+  "freqSlipMhz": 10,
+  "voltageDeltaPct": 1,
+  "permitIssued": true,
+  "dualOperatorSignoff": true,
+  "permitAgeMinutes": 10,
+  "islandCapacityMw": 100,
+  "islandLoadMw": 70,
+  "autoLoadShedArmed": false,
+  "postShedLoadMw": 70,
+  "breakers": [
+    {
+      "breakerId": "CB-101",
+      "role": "UTILITY_TIE",
+      "breakerState": "OPEN",
+      "disconnectState": "OPEN",
+      "groundSwitchClosed": true
+    },
+    {
+      "breakerId": "CB-201",
+      "role": "ISLAND_GEN",
+      "breakerState": "CLOSED",
+      "disconnectState": "CLOSED",
+      "groundSwitchClosed": false
+    }
+  ],
+  "expectedVerdict": "DENY_BREAKER_INTERLOCK_FAULT"
+}

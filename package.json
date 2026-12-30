@@ -1,0 +1,25 @@
+{
+  "name": "knolo-pack-substation-grid-island-switch",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Apache-2.0 synthetic electric grid substation breaker interlocking, islanding transfer permit, sync-check relay window, and stale SCADA heartbeat fail-closed Knowledge Image pack with pinned SHA-256, independent 3,072-state cross-check oracle, and knolo receipt verify/cite.",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "node replay.mjs --build",
+    "demo": "node demo.mjs",
+    "audit:pack": "node scripts/audit-pack.mjs",
+    "replay": "node replay.mjs",
+    "test": "node --test test.mjs",
+    "verify": "node scripts/audit-pack.mjs && node replay.mjs"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.4",
+    "@knolo/cli": "6.2.14",
+    "@knolo/core": "6.2.8",
+    "@knolo/mcp": "0.2.7"
+  }
+}

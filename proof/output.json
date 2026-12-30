@@ -1,0 +1,174 @@
+{
+  "disclaimer": "A receipt is an integrity check; it does not prove an external claim is true.",
+  "pins": {
+    "packName": "knolo-pack-substation-grid-island-switch",
+    "canonicalQuery": "substation grid island switch policy rule",
+    "partialQuery": "substation grid island switch policy rule",
+    "license": "Apache-2.0",
+    "allowPrivateUsed": false,
+    "disclaimer": "A receipt is an integrity check; it does not prove an external claim is true.",
+    "pack": "proof/substation-grid-island-switch.knolo",
+    "policy": "proof/policy.json",
+    "exportReport": "proof/export-report.json",
+    "sha256": "433d266965a26513e698d3ef024990c18a585fc435c10cd6a2b1019e564cb1aa",
+    "stateRoot": "sha256-58b7920c5717811e6477a7c2e324c7134d5843c0ffffd7034764bd8bab82201c",
+    "bytes": 10789,
+    "chunks": 5,
+    "findings": [],
+    "overrides": [],
+    "toolVersions": {
+      "@knolo/box": "0.1.4",
+      "@knolo/cli": "6.2.14",
+      "@knolo/core": "6.2.8",
+      "@knolo/mcp": "0.2.7"
+    }
+  },
+  "receipts": {
+    "full-policy": {
+      "bundleFile": "proof/full-policy.receipt.json",
+      "packFile": "proof/substation-grid-island-switch.knolo",
+      "query": "substation grid island switch policy rule",
+      "limit": 8,
+      "retrievedRuleIds": [
+        "breaker-interlock-grounding",
+        "islanding-permit-load-shed",
+        "scada-telemetry-integrity",
+        "switching-boundary",
+        "sync-check-relay-window"
+      ],
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_26844c795fc74d238168aba4",
+        "byteSha256": "433d266965a26513e698d3ef024990c18a585fc435c10cd6a2b1019e564cb1aa",
+        "stateRoot": "sha256-58b7920c5717811e6477a7c2e324c7134d5843c0ffffd7034764bd8bab82201c",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-3fc341af99c63b978a282e94fe60c192da337f6f22a22532e83c0f12e744f38a",
+        "pack": {
+          "byteSha256": "433d266965a26513e698d3ef024990c18a585fc435c10cd6a2b1019e564cb1aa",
+          "stateRoot": "sha256-58b7920c5717811e6477a7c2e324c7134d5843c0ffffd7034764bd8bab82201c"
+        }
+      }
+    },
+    "partial-policy": {
+      "bundleFile": "proof/partial-policy.receipt.json",
+      "packFile": "proof/substation-grid-island-switch.knolo",
+      "query": "substation grid island switch policy rule",
+      "limit": 2,
+      "retrievedRuleIds": [
+        "breaker-interlock-grounding",
+        "switching-boundary"
+      ],
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_67812eb152684fd980a943bb",
+        "byteSha256": "433d266965a26513e698d3ef024990c18a585fc435c10cd6a2b1019e564cb1aa",
+        "stateRoot": "sha256-58b7920c5717811e6477a7c2e324c7134d5843c0ffffd7034764bd8bab82201c",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-709cdac2f3639c7f753cdb9360cda79541940bb889af822020ab79efc74d587f",
+        "pack": {
+          "byteSha256": "433d266965a26513e698d3ef024990c18a585fc435c10cd6a2b1019e564cb1aa",
+          "stateRoot": "sha256-58b7920c5717811e6477a7c2e324c7134d5843c0ffffd7034764bd8bab82201c"
+        }
+      }
+    }
+  },
+  "oracle": {
+    "statesChecked": 3072,
+    "mismatches": 0
+  },
+  "partialReceiptAbstainProof": {
+    "receiptVerifyOk": true,
+    "retrievedRuleIds": [
+      "breaker-interlock-grounding",
+      "switching-boundary"
+    ],
+    "missingRuleIds": [
+      "islanding-permit-load-shed",
+      "scada-telemetry-integrity",
+      "sync-check-relay-window"
+    ],
+    "policyDecisionVerdict": "ABSTAIN_INCOMPLETE_POLICY"
+  },
+  "caseResults": [
+    {
+      "caseFile": "cases/approved-closed-transition-island.json",
+      "caseId": "approved-closed-transition-island",
+      "expectedVerdict": "APPROVE_ISLAND_SWITCH",
+      "actualVerdict": "APPROVE_ISLAND_SWITCH",
+      "receiptOk": true,
+      "findingsCount": 0
+    },
+    {
+      "caseFile": "cases/deny-grounded-bus-interlock-fault.json",
+      "caseId": "deny-grounded-bus-interlock-fault",
+      "expectedVerdict": "DENY_BREAKER_INTERLOCK_FAULT",
+      "actualVerdict": "DENY_BREAKER_INTERLOCK_FAULT",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/deny-island-spinning-reserve-shortfall.json",
+      "caseId": "deny-island-spinning-reserve-shortfall",
+      "expectedVerdict": "DENY_ISLAND_RESERVE_SHORTFALL",
+      "actualVerdict": "DENY_ISLAND_RESERVE_SHORTFALL",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/deny-missing-dual-operator-permit.json",
+      "caseId": "deny-missing-dual-operator-permit",
+      "expectedVerdict": "DENY_ISLAND_PERMIT_INVALID",
+      "actualVerdict": "DENY_ISLAND_PERMIT_INVALID",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/deny-sync-relay-phase-angle-exceeded.json",
+      "caseId": "deny-sync-relay-phase-angle-exceeded",
+      "expectedVerdict": "DENY_SYNC_CHECK_WINDOW_VIOLATION",
+      "actualVerdict": "DENY_SYNC_CHECK_WINDOW_VIOLATION",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/negative-ambiguous-duplicate-breaker-state.json",
+      "caseId": "negative-ambiguous-duplicate-breaker-state",
+      "expectedVerdict": "ABSTAIN_AMBIGUOUS_TELEMETRY",
+      "actualVerdict": "ABSTAIN_AMBIGUOUS_TELEMETRY",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/negative-incomplete-truncated-telemetry-log.json",
+      "caseId": "negative-incomplete-truncated-telemetry-log",
+      "expectedVerdict": "ABSTAIN_INCOMPLETE_TELEMETRY",
+      "actualVerdict": "ABSTAIN_INCOMPLETE_TELEMETRY",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/negative-stale-scada-heartbeat.json",
+      "caseId": "negative-stale-scada-heartbeat",
+      "expectedVerdict": "ABSTAIN_STALE_SCADA_HEARTBEAT",
+      "actualVerdict": "ABSTAIN_STALE_SCADA_HEARTBEAT",
+      "receiptOk": true,
+      "findingsCount": 1
+    }
+  ]
+}

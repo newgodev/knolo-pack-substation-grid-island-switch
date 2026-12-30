@@ -1,0 +1,35 @@
+{
+  "caseId": "deny-missing-dual-operator-permit",
+  "substationId": "SUB-SYNTH-WEST-230KV",
+  "operation": "CLOSED_TRANSITION_ISLAND",
+  "scadaHeartbeatAgeSec": 4,
+  "scadaQualityFlag": "GOOD",
+  "syncRelayHealthy": true,
+  "phaseAngleDeg": 4,
+  "freqSlipMhz": 15,
+  "voltageDeltaPct": 1,
+  "permitIssued": true,
+  "dualOperatorSignoff": false,
+  "permitAgeMinutes": 10,
+  "islandCapacityMw": 100,
+  "islandLoadMw": 70,
+  "autoLoadShedArmed": false,
+  "postShedLoadMw": 70,
+  "breakers": [
+    {
+      "breakerId": "CB-101",
+      "role": "UTILITY_TIE",
+      "breakerState": "CLOSED",
+      "disconnectState": "CLOSED",
+      "groundSwitchClosed": false
+    },
+    {
+      "breakerId": "CB-201",
+      "role": "ISLAND_GEN",
+      "breakerState": "CLOSED",
+      "disconnectState": "CLOSED",
+      "groundSwitchClosed": false
+    }
+  ],
+  "expectedVerdict": "DENY_ISLAND_PERMIT_INVALID"
+}

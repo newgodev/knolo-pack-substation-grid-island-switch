@@ -1,0 +1,35 @@
+{
+  "caseId": "deny-sync-relay-phase-angle-exceeded",
+  "substationId": "SUB-SYNTH-WEST-230KV",
+  "operation": "RESYNC_TO_GRID",
+  "scadaHeartbeatAgeSec": 5,
+  "scadaQualityFlag": "GOOD",
+  "syncRelayHealthy": true,
+  "phaseAngleDeg": 14,
+  "freqSlipMhz": 20,
+  "voltageDeltaPct": 2,
+  "permitIssued": true,
+  "dualOperatorSignoff": true,
+  "permitAgeMinutes": 20,
+  "islandCapacityMw": 100,
+  "islandLoadMw": 75,
+  "autoLoadShedArmed": false,
+  "postShedLoadMw": 75,
+  "breakers": [
+    {
+      "breakerId": "CB-101",
+      "role": "UTILITY_TIE",
+      "breakerState": "OPEN",
+      "disconnectState": "CLOSED",
+      "groundSwitchClosed": false
+    },
+    {
+      "breakerId": "CB-201",
+      "role": "ISLAND_GEN",
+      "breakerState": "CLOSED",
+      "disconnectState": "CLOSED",
+      "groundSwitchClosed": false
+    }
+  ],
+  "expectedVerdict": "DENY_SYNC_CHECK_WINDOW_VIOLATION"
+}

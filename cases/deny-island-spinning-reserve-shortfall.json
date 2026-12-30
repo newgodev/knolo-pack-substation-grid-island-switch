@@ -1,0 +1,35 @@
+{
+  "caseId": "deny-island-spinning-reserve-shortfall",
+  "substationId": "SUB-SYNTH-WEST-230KV",
+  "operation": "OPEN_TRANSITION_ISLAND",
+  "scadaHeartbeatAgeSec": 5,
+  "scadaQualityFlag": "GOOD",
+  "syncRelayHealthy": true,
+  "phaseAngleDeg": 0,
+  "freqSlipMhz": 0,
+  "voltageDeltaPct": 0,
+  "permitIssued": true,
+  "dualOperatorSignoff": true,
+  "permitAgeMinutes": 12,
+  "islandCapacityMw": 100,
+  "islandLoadMw": 92,
+  "autoLoadShedArmed": false,
+  "postShedLoadMw": 92,
+  "breakers": [
+    {
+      "breakerId": "CB-101",
+      "role": "UTILITY_TIE",
+      "breakerState": "OPEN",
+      "disconnectState": "CLOSED",
+      "groundSwitchClosed": false
+    },
+    {
+      "breakerId": "CB-201",
+      "role": "ISLAND_GEN",
+      "breakerState": "CLOSED",
+      "disconnectState": "CLOSED",
+      "groundSwitchClosed": false
+    }
+  ],
+  "expectedVerdict": "DENY_ISLAND_RESERVE_SHORTFALL"
+}
